@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Método Reset Metabólico 14D - Ebook completo sobre como resetar seus hábitos em 14 dias">
+    <meta name="theme-color" content="#2D6A4F">
+    <title>Método Reset Metabólico 14D - Ebook Completo</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap');
+
+        :root {
+            --verde-eucalipto: #2D6A4F;
+            --verde-menta: #52B788;
+            --verde-claro: #95D5B2;
+            --branco: #FFFFFF;
+            --cinza-escuro: #2C3E50;
+            --cinza-leve: #B0BEC5;
+            --rosa: #E84C3D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--cinza-escuro);
+            line-height: 1.6;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9f2ee 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(82, 183, 136, 0.2);
+            padding: 1rem 0;
+            z-index: 1000;
+            margin-bottom: 2rem;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-weight: 700;
+            color: var(--verde-eucalipto);
+            font-size: 1.1rem;
+        }
+
+        .nav-controls {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        button {
+            background: var(--verde-menta);
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: var(--verde-eucalipto);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(82, 183, 136, 0.3);
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+        }
+
+        .tag-mono {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--verde-menta);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+            text-align: center;
+        }
+
+        .geo-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .geo-line .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--verde-menta);
+            border-radius: 50%;
+        }
+
+        .geo-line .line {
+            width: 40px;
+            height: 1px;
+            background: linear-gradient(to right, var(--verde-menta), transparent);
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--verde-eucalipto);
+            text-align: center;
+            margin: 0.5rem 0 1rem 0;
+            letter-spacing: -0.01em;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--verde-eucalipto);
+            text-align: center;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: var(--cinza-leve);
+            text-align: center;
+            font-weight: 500;
+            margin-bottom: 2rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+            font-size: 1rem;
+        }
+
+        .card {
+            background: #fafbfc;
+            border: 1px solid #e8ece9;
+            border-left: 4px solid var(--verde-menta);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-left-color: var(--verde-eucalipto);
+            background: #f5f9f7;
+        }
+
+        .card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--verde-eucalipto);
+            margin-bottom: 0.8rem;
+        }
+
+        .card p {
+            margin-bottom: 0.6rem;
+            font-size: 0.95rem;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #f0faf6 0%, #e8f7f0 100%);
+            border: 1px solid #d4ece1;
+            border-left: 4px solid var(--verde-menta);
+            border-radius: 8px;
+            padding: 1.8rem;
+            margin: 2rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .highlight::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(82, 183, 136, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .highlight h3 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--verde-eucalipto);
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .highlight p {
+            position: relative;
+            z-index: 1;
+        }
+
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-left: 4px solid var(--rosa);
+            border-radius: 8px;
+            padding: 1.8rem;
+            margin: 2rem 0;
+        }
+
+        .warning h3 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--rosa);
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.9rem;
+            text-align: justify;
+            font-size: 0.95rem;
+        }
+
+        ul li::marker {
+            color: var(--verde-menta);
+            font-weight: 700;
+        }
+
+        .cover {
+            background: linear-gradient(135deg, var(--verde-eucalipto) 0%, var(--verde-menta) 100%);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 500px;
+            margin-bottom: 2rem;
+        }
+
+        .cover h1 {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .cover .subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.2rem;
+        }
+
+        .cover .dots {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .cover .dot {
+            width: 10px;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        .closing-card {
+            background: linear-gradient(135deg, #f0faf6 0%, #e8f7f0 100%);
+            border: 1px solid #d4ece1;
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .closing-card p {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .closing-card strong {
+            color: var(--verde-eucalipto);
+        }
+
+        .closing-cta {
+            font-weight: 700;
+            color: var(--verde-menta);
+            font-size: 1.1rem;
+            margin-top: 1.5rem !important;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            color: var(--cinza-leve);
+            border-top: 1px solid #e8ece9;
+            margin-top: 4rem;
+        }
+
+        .brand {
+            font-weight: 700;
+            color: var(--verde-eucalipto);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .mono {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            letter-spacing: 0.05em;
+            margin-top: 1rem;
+        }
+
+        /* CTA SECTION */
+        .cta-section {
+            background: linear-gradient(135deg, var(--verde-eucalipto) 0%, var(--verde-menta) 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 3rem 2rem;
+            margin: 3rem 0 2rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .cta-container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-section h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .cta-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.05rem;
+            margin-bottom: 2rem;
+        }
+
+        .price-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            max-width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .price-old {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            text-decoration: line-through;
+            margin-bottom: 0.3rem;
+        }
+
+        .price-new {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #ffd700;
+            margin-bottom: 0.5rem;
+        }
+
+        .price-label {
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            color: var(--verde-eucalipto);
+            border: none;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+            margin: 1.5rem 0;
+            box-shadow: 0 12px 32px rgba(255, 215, 0, 0.4);
+            letter-spacing: 0.5px;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .cta-button:hover::before {
+            left: 100%;
+        }
+
+        .cta-button:hover {
+            background: linear-gradient(135deg, #ffed4e 0%, #ffd700 100%);
+            transform: translateY(-4px);
+            box-shadow: 0 16px 40px rgba(255, 215, 0, 0.5);
+        }
+
+        .cta-button:active {
+            transform: translateY(-2px);
+        }
+
+        .button-text {
+            font-weight: 700;
+        }
+
+        .button-arrow {
+            font-size: 1.4rem;
+            animation: slideRightLoop 1.8s ease-in-out infinite;
+            display: inline-block;
+        }
+
+        @keyframes slideRightLoop {
+            0%, 100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+            50% {
+                transform: translateX(8px);
+            }
+        }
+
+        .cta-guarantee {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.9rem;
+            margin-top: 1.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 768px) {
+            .cta-section {
+                padding: 2rem 1rem;
+                margin: 2rem 0 1.5rem 0;
+            }
+
+            .cta-section h2 {
+                font-size: 1.6rem;
+            }
+
+            .cta-subtitle {
+                font-size: 0.95rem;
+            }
+
+            .price-new {
+                font-size: 2rem;
+            }
+
+            .cta-button {
+                padding: 0.9rem 2rem;
+                font-size: 1rem;
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        .progress-bar {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: var(--verde-menta);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(82, 183, 136, 0.4);
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+
+        .progress-bar:hover {
+            background: var(--verde-eucalipto);
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            section {
+                padding: 1.5rem 1rem;
+                margin-bottom: 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            .cover {
+                min-height: 400px;
+                padding: 2.5rem 1rem;
+            }
+
+            .cover h1 {
+                font-size: 2rem;
+            }
+
+            .progress-bar {
+                width: 45px;
+                height: 45px;
+                font-size: 0.8rem;
+                bottom: 15px;
+                right: 15px;
+            }
+
+            .nav-controls {
+                gap: 0.5rem;
+            }
+
+            button {
+                padding: 0.5rem 0.9rem;
+                font-size: 0.8rem;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">🍃 Reset Metabólico 14D</div>
+            <div class="nav-controls">
+                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Topo</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- CAPA -->
+        <section class="cover">
+            <div class="tag-mono">• Ebook Método Reset Metabólico •</div>
+            <h1>Reset Metabólico 14D</h1>
+            <p class="subtitle">Um guia educacional para mulheres que querem mudar hábitos e recuperar a saúde</p>
+            <div class="dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 01 -->
+        <section>
+            <div class="geo-line">
+                <span class="line"></span>
+                <span class="dot"></span>
+                <span class="line"></span>
+            </div>
+            <span class="tag-mono">Capítulo 01</span>
+            <h1>O Que Você Vai Aprender</h1>
+            <p class="subtitle">Os 6 capítulos que mudarão sua relação com comida, movimento e bem-estar</p>
+
+            <div class="highlight">
+                <h3>📖 A Estrutura Deste Guia</h3>
+                <p>Este ebook foi criado para você entender <strong>por que</strong> os hábitos atuais não funcionam e <strong>como</strong> o método reset metabólico 14D muda isso em apenas 2 semanas.</p>
+                <p>Cada capítulo é autoexplicativo. Leia na ordem ou pule para o tema que mais interessa.</p>
+            </div>
+
+            <div class="card">
+                <h3>Capítulo 1: O Que Você Vai Aprender</h3>
+                <p>Visão geral do método e por que apenas 14 dias funcionam.</p>
+            </div>
+
+            <div class="card">
+                <h3>Capítulo 2: Os 5 Pilares</h3>
+                <p>As cinco áreas que você precisa equilibrar para ter um metabolismo saudável.</p>
+            </div>
+
+            <div class="card">
+                <h3>Capítulo 3: Os Sabotadores Silenciosos</h3>
+                <p>O que você pode estar fazendo errado sem saber e que destrói seus resultados.</p>
+            </div>
+
+            <div class="card">
+                <h3>Capítulo 4: Como o Método 14D Funciona</h3>
+                <p>A progressão dia a dia e o que esperar em cada semana.</p>
+            </div>
+
+            <div class="card">
+                <h3>Capítulo 5: Psicologia das Mudanças</h3>
+                <p>Como preparar sua mente para aceitar novos hábitos sem sofrer.</p>
+            </div>
+
+            <div class="card">
+                <h3>Capítulo 6: Além dos 14 Dias</h3>
+                <p>Como manter os hábitos para sempre e não voltar ao antes.</p>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 02 -->
+        <section>
+            <div class="geo-line">
+                <span class="line"></span>
+                <span class="dot"></span>
+                <span class="line"></span>
+            </div>
+            <span class="tag-mono">Capítulo 02</span>
+            <h1>Os 5 Pilares que Equilibram Tudo</h1>
+            <p class="subtitle">Nenhum deles funciona sozinho. Juntos, eles são imbatíveis.</p>
+
+            <div class="card">
+                <h3>💧 Pilar 1: Hidratação</h3>
+                <p><strong>Por que funciona:</strong> Água melhora a pele, acelera o metabolismo, reduz apetite falso.</p>
+                <p><strong>O mínimo:</strong> 8 copos por dia. Não é negociável.</p>
+            </div>
+
+            <div class="card">
+                <h3>🥗 Pilar 2: Nutrição Real</h3>
+                <p><strong>Por que funciona:</strong> Comida de verdade sacia. Açúcar refinado deixa você com fome sempre.</p>
+                <p><strong>A regra:</strong> 90% comida real, 10% flexibilidade. Sem culpa.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚶 Pilar 3: Movimento Diário</h3>
+                <p><strong>Por que funciona:</strong> Caminhada de 20 min já muda hormônios, energia e disposição.</p>
+                <p><strong>Não precisa:</strong> Academia pesada. Apenas mover o corpo todo dia.</p>
+            </div>
+
+            <div class="card">
+                <h3>😴 Pilar 4: Sono de Qualidade</h3>
+                <p><strong>Por que funciona:</strong> Dormindo bem, você emagrece enquanto dorme. Sem dormir, nada funciona.</p>
+                <p><strong>O alvo:</strong> 7-8 horas por noite. Consistente.</p>
+            </div>
+
+            <div class="card">
+                <h3>🧠 Pilar 5: Estresse e Emoções</h3>
+                <p><strong>Por que funciona:</strong> Estresse dispara cortisol que dispara fome emocional.</p>
+                <p><strong>A solução:</strong> Respiração, meditação, caminhada. Algo que acalme.</p>
+            </div>
+
+            <div class="highlight">
+                <h3>💡 O Segredo: Eles Funcionam Juntos</h3>
+                <p>Se você só come bem, mas não dorme, não funciona. Se caminha mas come mal, não funciona. Os 5 pilares são um sistema. Um sustenta o outro. É por isso que o método funciona.</p>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 03 -->
+        <section>
+            <div class="geo-line">
+                <span class="line"></span>
+                <span class="dot"></span>
+                <span class="line"></span>
+            </div>
+            <span class="tag-mono">Capítulo 03</span>
+            <h1>Os Sabotadores Silenciosos</h1>
+            <p class="subtitle">Por que você come mais e não consegue manter os hábitos</p>
+
+            <div class="card">
+                <h3>🍫 Excesso de Açúcar</h3>
+                <p><strong>O problema biológico:</strong> Açúcar dispara dopamina no cérebro (mesma reação de drogas viciantes). Quanto mais você come, mais quer.</p>
+                <p><strong>O ciclo viciante:</strong> Come doce → pico de energia → queda rápida → fome de novo. Isso se repete o dia todo.</p>
+            </div>
+
+            <div class="card">
+                <h3>🛏️ Sono Insuficiente</h3>
+                <p><strong>O problema fisiológico:</strong> Sem dormir, seu corpo não produz leptina (hormônio da saciedade) e produz mais grelina (hormônio da fome).</p>
+                <p><strong>O resultado:</strong> Você come mais, escolhe pior, quer mais doces. É biologia, não fraqueza.</p>
+            </div>
+
+            <div class="card">
+                <h3>💧 Desidratação</h3>
+                <p><strong>O problema:</strong> Seu cérebro envia o mesmo sinal para fome e sede. Você confunde uma coisa com a outra.</p>
+                <p><strong>A consequência:</strong> Belisca o dia todo quando na verdade só precisa de água. Ganho de peso sem motivo aparente.</p>
+            </div>
+
+            <div class="card">
+                <h3>🤔 Falta de Planejamento</h3>
+                <p><strong>O problema psicológico:</strong> Sem comida pronta, você acaba escolhendo o mais fácil: junk food, doces.</p>
+                <p><strong>O padrão:</strong> Sem planejamento = decisões ruins = culpa = falta de consistência = resultado zero.</p>
+            </div>
+
+            <div class="card">
+                <h3>😰 Estresse e Emoções</h3>
+                <p><strong>O problema emocional:</strong> Quando estressada, você busca comida como consolação. É normal, mas mata o progresso.</p>
+                <p><strong>O ciclo:</strong> Estresse → come doce → culpa → mais estresse → mais comida.</p>
+            </div>
+
+            <div class="highlight">
+                <h3>🎯 Entender os Sabotadores é Poder</h3>
+                <p>Quando você entende <strong>por que</strong> come mais quando dorme pouco, pode planejar: "Vou dormir bem para não comer doce amanhã". É inteligência, não força de vontade.</p>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 04 -->
+        <section>
+            <div class="geo-line">
+                <span class="line"></span>
+                <span class="dot"></span>
+                <span class="line"></span>
+            </div>
+            <span class="tag-mono">Capítulo 04</span>
+            <h1>Como o Método 14D Funciona</h1>
+            <p class="subtitle">A progressão e a mentalidade por trás</p>
+
+            <div class="highlight">
+                <h3>📅 A Estrutura dos 14 Dias</h3>
+                <p><strong>Semana 1 (Dias 1-7): Preparação e Reconhecimento</strong> — Você aprende sobre seus hábitos atuais, elimina o óbvio, começa a beber água, entende como se sente.</p>
+                <p><strong>Semana 2 (Dias 8-14): Consolidação e Intensidade</strong> — Seu corpo já se adaptou. Você aumenta a hidratação, movimento fica mais intenso, hábitos viram automáticos.</p>
+                <p><strong>O que acontece:</strong> Nos primeiros 7 dias, será estranho. Fome, fadiga leve, vontade de desistir. Isso é normal. Seu corpo se adapta.</p>
+                <p><strong>Dias 8-14:</strong> Começa a ficar fácil. Você tem mais energia, menos fome, vontade de doces reduz.</p>
+                <p><strong>Dia 15 em diante:</strong> Os novos hábitos já fazem parte de você. Não pensa mais, só faz.</p>
+            </div>
+
+            <p><strong>A Progressão é Científica</strong></p>
+            <ul>
+                <li><strong>Comece fácil.</strong> Se começar muito radical, seu corpo entra em pânico e você volta aos hábitos antigos.</li>
+                <li><strong>Aumente gradualmente.</strong> Uma mudança por vez é mantível. Múltiplas mudanças causam recaída.</li>
+                <li><strong>Seu corpo se adapta, não sofre.</strong> O método respeita seu ritmo. Se sentir muito mal, está fazendo errado.</li>
+            </ul>
+
+            <div class="warning">
+                <h3>⚠️ O Que NÃO é o Método</h3>
+                <ul>
+                    <li><strong>Não é dieta.</strong> Não conta caloria. Não proíbe comida. Apenas escolhas melhores.</li>
+                    <li><strong>Não é academia pesada.</strong> Caminhada de 20 min já muda tudo.</li>
+                    <li><strong>Não promete emagrecimento garantido.</strong> Garantimos que se sentirá melhor.</li>
+                    <li><strong>Não é sofrimento.</strong> Se estiver sofrendo, está fazendo errado.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 05 -->
+        <section>
+            <div class="geo-line">
+                <span class="line"></span>
+                <span class="dot"></span>
+                <span class="line"></span>
+            </div>
+            <span class="tag-mono">Capítulo 05</span>
+            <h1>A Psicologia das Mudanças de Hábitos</h1>
+            <p class="subtitle">O que sua mente precisa saber</p>
+
+            <div class="highlight">
+                <h3>🧠 Por que é Difícil Mudar (e como fica fácil)</h3>
+                <p><strong>Seu cérebro ama rotina.</strong> Mesmo se é ruim, seu cérebro acha seguro porque é conhecido. Mudar assusta.</p>
+                <p><strong>Neuroplasticidade = sua amiga.</strong> Seu cérebro pode ser reprogramado. Depois de 14 dias fazendo algo novo, o novo vira normal para seu cérebro.</p>
+                <p><strong>O método funciona em duas frentes:</strong> Corpo (água, sono, movimento) + Mente (reprogramação neural). Ambas são necessárias.</p>
+            </div>
+
+            <p><strong>Como Lidar com a Vontade de Doces</strong></p>
+            <ul>
+                <li><strong>A vontade é REAL.</strong> Não é fraqueza. Açúcar causa dependência biológica. Você não é fraca, açúcar é viciante.</li>
+                <li><strong>Aceite que vai ter vontade (especialmente semana 1).</strong> Não é erro seu. É esperado. O método ajuda seu corpo a reduzir isso naturalmente.</li>
+                <li><strong>Comida real sacia melhor que doce.</strong> Quando sua energia estabiliza, a vontade diminui naturalmente.</li>
+                <li><strong>Fruta é seu amigo.</strong> Maçã, morango, banana têm açúcar natural mas com fibra. Use frutas quando bater vontade.</li>
+                <li><strong>Uma refeição ruim não quebra o progresso.</strong> Volte amanhã. 90% consistência é vitória.</li>
+            </ul>
+
+            <div class="highlight">
+                <h3>💪 Mentalidade de Ouro</h3>
+                <p style="font-weight: 700; font-style: italic; font-size: 1.05rem; margin-top: 1rem;">"Eu não sou fraca. Meu corpo está aprendendo novos hábitos. Isso leva tempo. Consistência bate perfeição sempre."</p>
+                <p>Repita isso toda vez que quiser desistir. Porque é verdade.</p>
+            </div>
+        </section>
+
+        <!-- CAPÍTULO 06 -->
+        <section>
+            <div class="geo-line">
+                <span class="line"></span>
+                <span class="dot"></span>
+                <span class="line"></span>
+            </div>
+            <span class="tag-mono">Capítulo 06</span>
+            <h1>Além dos 14 Dias</h1>
+            <p class="subtitle">Como manter esses novos hábitos para sempre</p>
+
+            <div class="highlight">
+                <h3>🎊 Você Terminou os 14 Dias!</h3>
+                <p>Parabéns. Você não é a mesma pessoa que era 14 dias atrás. Seus hábitos mudaram. Agora vem a parte mais importante: <strong>manter</strong>.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔄 Repita o Método</h3>
+                <p>Se conseguiu uma vez, consegue novamente. Mas desta vez será mais fácil. Você já sabe como se sente bem.</p>
+            </div>
+
+            <div class="card">
+                <h3>📈 Evolua Gradualmente</h3>
+                <p>Terceira rodada? Aumente a intensidade do exercício. Comece musculação leve. Seu corpo está pronto para novos desafios.</p>
+            </div>
+
+            <div class="card">
+                <h3>👯 Compartilhe a Jornada</h3>
+                <p>Convide uma amiga para fazer junto. Responsabilidade mútua funciona. Acompanhada é fácil persistir.</p>
+            </div>
+
+            <p style="margin-top: 2rem;"><strong>As 5 Regras de Ouro para Nunca Voltar ao Antes</strong></p>
+            <ul>
+                <li><strong>Água é não-negociável.</strong> 8 copos todos os dias. É grátis e muda tudo.</li>
+                <li><strong>Movimento é parte da vida.</strong> Não é "exercício punição". É cuidado com você. 20 min de caminhada conta.</li>
+                <li><strong>Durma bem, sempre.</strong> Sono é investimento. Sem dormir bem, tudo desmorona.</li>
+                <li><strong>Alimentos reais são a regra.</strong> 90% bom, 10% relaxado. Sustentável para sempre.</li>
+                <li><strong>Um dia ruim não desfaz 13 dias bons.</strong> Culpa não ajuda. Volta amanhã sem drama.</li>
+            </ul>
+
+            <div class="highlight">
+                <h3>🌟 O Verdadeiro Resultado</h3>
+                <p>O maior resultado não é o número na balança. É acordar com energia. É conseguir subir uma escada sem cansar. É olhar no espelho e gostar. É se sentir no controle.</p>
+                <p><strong>Isso é o que dura. Isso é o que muda a vida.</strong></p>
+            </div>
+        </section>
+
+        <!-- CLOSING -->
+        <section>
+            <div class="geo-line">
+                <span class="line"></span>
+                <span class="dot"></span>
+                <span class="line"></span>
+            </div>
+            <span class="tag-mono">Capítulo Final</span>
+            <h2>Comece Agora</h2>
+
+            <div class="closing-card">
+                <p><strong>Você tem tudo que precisa para começar.</strong></p>
+                <p>Você entende os 5 pilares. Você sabe quais são os sabotadores. Você tem a mentalidade certa.</p>
+                <p><strong>Agora é a hora.</strong> Escolha um dia esta semana para começar. Não espere segunda-feira. Não espere estar 100% pronto. Comece hoje.</p>
+                <p class="closing-cta">Comece hoje · Não segunda · Agora</p>
+            </div>
+        </section>
+
+        <!-- CTA - CALL TO ACTION -->
+        <section class="cta-section">
+            <div class="cta-container">
+                <h2>Pronto Para Começar?</h2>
+                <p class="cta-subtitle">Todos os checklists, receitas e lembretes automáticos no seu celular</p>
+                
+                <div class="price-card">
+                    <div class="price-old">R$ 29,90</div>
+                    <div class="price-new">R$ 8,99</div>
+                    <div class="price-label">Por tempo limitado</div>
+                </div>
+
+                <button class="cta-button" id="ctaButton">
+                    <span class="button-text">✨ Começar Agora</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+                <p class="cta-guarantee">✓ Acesso imediato · ✓ Sem compromisso · ✓ Garantia 7 dias</p>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p class="brand">Método Reset Metabólico 14D</p>
+            <p>Um guia educacional para mulheres que querem mudar hábitos e recuperar a saúde.</p>
+            <p class="mono">© 2024 MÉTODO RESET METABÓLICO — Web Version</p>
+        </footer>
+    </div>
+
+    <!-- PROGRESS BUTTON -->
+    <div class="progress-bar" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Voltar ao topo">↑</div>
+
+    <script>
+        // LINK DO APP
+        const linkCompra = 'https://pay.kirvano.com/44391bc7-6d59-4b0a-aa97-ce28336fe51f';
+
+        // CONFIGURAR BOTÃO CTA
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctaButton = document.getElementById('ctaButton');
+            
+            if (ctaButton) {
+                ctaButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    console.log('Redirecionando para:', linkCompra);
+                    window.open(linkCompra, '_blank');
+                });
+            }
+        });
+
+        // ATUALIZAR BARRA DE PROGRESSO
+        window.addEventListener('scroll', () => {
+            const progress = document.querySelector('.progress-bar');
+            if (progress) {
+                const scrolled = window.scrollY;
+                const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+                const percentage = (scrolled / maxScroll) * 100;
+                progress.textContent = Math.round(percentage) + '%';
+            }
+        });
+
+        // ATALHOS DE TECLADO
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Home') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            if (e.key === 'End') {
+                window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+            }
+        });
+
+        // LOG CONSOLE
+        console.log('%c✅ Ebook carregado com sucesso!', 'color: #52B788; font-size: 14px; font-weight: bold;');
+        console.log('%c🔗 Link do app configurado:', linkCompra, 'color: #2D6A4F; font-size: 12px;');
+    </script>
+</body>
+</html>
